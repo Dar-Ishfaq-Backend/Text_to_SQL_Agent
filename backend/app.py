@@ -26,9 +26,10 @@ generation_config = {
 }
 
 model = genai.GenerativeModel(
-    model_name="gemini-1.5-flash",
+    model_name="gemini-2.5-flash",
     generation_config=generation_config,
 )
+
 
 DB_PATH = "sample_database.db"
 
