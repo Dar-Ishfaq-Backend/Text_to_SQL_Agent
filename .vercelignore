@@ -1,0 +1,24 @@
+# Node
+node_modules/
+build/
+
+# Env files
+.env
+.env.local
+*.env
+
+# Vercel local state
+.vercel/
+backend/.vercel/
+
+# Python local tooling/venvs
+backend/sql_env/
+backend/_uv/
+backend/__pycache__/
+*.pyc
+
+# Runtime data (regenerated in /tmp)
+backend/sample_database.db
+
+# Git
+.git/

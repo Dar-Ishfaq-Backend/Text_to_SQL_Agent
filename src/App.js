@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Send, Database, CheckCircle, Loader, Trash2, Copy } from 'lucide-react';
 
+const API_BASE = process.env.REACT_APP_API_URL || (window.location.hostname === 'localhost' ? 'http://localhost:5000' : '');
+
 function App() {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
@@ -15,7 +17,7 @@ function App() {
   useEffect(scrollToBottom, [messages]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/schema')
+    fetch(`${API_BASE}/api/schema`)
       .then(res => res.json())
       .then(data => {
         if (data.success) {
@@ -46,7 +48,7 @@ function App() {
     setLoading(true);
 
     try {
-      const res = await fetch('http://localhost:5000/api/query', {
+      const res = await fetch(`${API_BASE}/api/query`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ query })

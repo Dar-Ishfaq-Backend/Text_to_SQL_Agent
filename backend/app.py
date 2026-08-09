@@ -9,6 +9,7 @@ import sqlite3
 import os
 import json
 import re
+import tempfile
 from datetime import datetime
 import google.generativeai as genai
 
@@ -31,7 +32,7 @@ model = genai.GenerativeModel(
 )
 
 
-DB_PATH = "sample_database.db"
+DB_PATH = os.path.join(tempfile.gettempdir(), "sample_database.db")
 
 def init_database():
     """Initialize sample database"""
@@ -109,6 +110,9 @@ def init_database():
     
     conn.commit()
     conn.close()
+
+# Initialize the in-memory sample database on serverless startup
+init_database()
 
 def get_schema_info():
     """Get database schema"""
