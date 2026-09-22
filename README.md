@@ -203,6 +203,19 @@ This project is licensed under the **MIT License**.
 
 ---
 
+---
+
+## 👤 Let's Connect
+
+**Ishfaq Dar | Data Analyst & Developer**
+
+📧 Email: [dar1.ishfaq36@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=dar1.ishfaq36@gmail.com)  
+💼 LinkedIn: [Ishfaq Dar](https://www.linkedin.com/in/ishfaq-dar-aaa277240/)  
+🐙 GitHub: [AshfaqAIML](https://github.com/AshfaqAIML)  
+🌐 Portfolio: [AI & ML Portfolio](https://ai-and-ml-portfolio.vercel.app/)  
+
+---
+
 ## 🤝 Acknowledgment
 
 **Alhamdulillah**, this project was completed with patience, persistence, and continuous learning.
